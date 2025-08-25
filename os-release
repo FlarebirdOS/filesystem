@@ -1,0 +1,10 @@
+NAME="Flarebird Linux"
+PRETTY_NAME="Flarebird Linux"
+ID=flarebird
+BUILD_ID=rolling
+ANSI_COLOR="38;2;23;147;209"
+HOME_URL="https://flarebirdos.github.io"
+DOCUMENTATION_URL="https://github.com/flarebirdos/Flarebird/wiki"
+SUPPORT_URL="https://github.com/flarebirdos/Flarebird/wiki"
+BUG_REPORT_URL="https://github.com/flarebirdos/Flarebird/issues"
+LOGO=flarebird-logo
